@@ -1,9 +1,6 @@
-def main():
-    Value1 = int(input("Enter First Value:"))
-    Value2 = int(input("Enter Second Value:"))
-
-    Mul = Value1 * Value2
-
-    print("Multiplication is:", Mul)
-
-main()
+def multiply(a,b):
+    return a*b
+num1 = int(input("Enter First Number:"))
+num2 = int(input("Enter Second Number:"))
+result = multiply(num1 , num2)
+print("multiplication is:",result)

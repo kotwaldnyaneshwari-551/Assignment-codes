@@ -1,6 +1,3 @@
-def marvellous():
-    print("Inside Marvellous")
-def main():
-    marvellous()
-if __name__ == "__main__":
-    main()
+def greet():
+    print("Hello, Welcome to Python!")
+greet()    

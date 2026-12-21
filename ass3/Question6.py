@@ -1,5 +1,5 @@
 import sys
-a = 30
-print(type(a))
-print(id(a))
-print(sys.getsizeof(a))
+x = input("Enter a Value:")
+print("Data type:" ,type(x))
+print("Memory Address:", id(x))
+print("Size in bytes:",sys.getsizeof(x))
